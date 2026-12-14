@@ -7,7 +7,7 @@
 
 
 
-<p><style> body { font-family: times-new-roman; } </style></p>
+<p style="font-family: 'Times New Roman', Times, serif;">OREO.</p>
 
 <img width="300" height="300" alt="Untitled228_20261206175938" src="https://file.garden/ak3Jq3ZeUXf7_j2X/Untitled422_20261213174504.png" />
 
