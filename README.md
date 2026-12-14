@@ -7,7 +7,7 @@
 
 
 
-<p>${\textsrm{\color{#FFFFF}OREO}}$‎</p>
+<p>${\textsrm{OREO}}$‎</p>
 
 <img width="300" height="300" alt="Untitled228_20261206175938" src="https://file.garden/ak3Jq3ZeUXf7_j2X/Untitled422_20261213174504.png" />
 
@@ -17,11 +17,11 @@
  <p> Please don't copy or take heavy inspo off my skins, if you're just taking small inspo, it's fine </p>
  <p> If you want to cuddle or hide, ask! Most chances I'll say yes ^^ </p>
   <p> ^ Adding onto this, I also don't mind ships / duos cuddling or sitting w/ me. Js don't start a rp </p>
- <p> If you want to see more Abt me, mainly check out my strawpage!! </p>
+ <p> If you want to see more Abt me, mainly check out my strawpage!! it's pretty old but i update it every now and then </p>
   <p> 𝖫𝖠𝖲𝖳 𝖴𝖯𝖣𝖠𝖳𝖤𝖣 : ¹²/¹⁴/²⁰²⁶ </p>
 </details>
 
-![](https://komarev.com/ghpvc/?username=VERDlCT&color=8587a3&style=flat-square&label=AMMO+.ᐟ)
+![](https://cosmicrot.net/Assets/Images/Stamps_and_Decor/Stamps/ufo.png)
 
 
 [strwpg‎](https://hioreo.straw.page) ‎ ‎ .‎ ‎ ‎ [rblx](https://www.roblox.com/users/364187899/profile) ‎ ‎ .‎ ‎ ‎ [guns](https://guns.lol/oreosinwater) ‎ ‎ .‎ ‎ ‎ [tree](https://colormytree.me/2026/01M9RJDT1R7059D1MBDWV2E94Y)
